@@ -1,0 +1,10 @@
+include LICENSE CITATION.cff DATA_AVAILABILITY.md SECURITY.md CONTRIBUTING.md CHANGELOG.md
+recursive-include docs *.md *.json *.tex
+recursive-include scripts *.py
+recursive-include analysis *.py
+recursive-include tests *.py
+recursive-exclude * __pycache__ *.pyc
+prune data
+prune private_data
+prune results
+prune dist

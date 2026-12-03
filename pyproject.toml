@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "savant-bench"
+version = "1.1.0"
+description = "Peer-assisted vector-system prediction and aggregate reanalysis; datasets supplied separately"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Mohit Nagpal", email = "mht.nagpal@gmail.com"}]
+dependencies = ["numpy>=1.26,<3"]
+classifiers = ["Development Status :: 4 - Beta", "Intended Audience :: Science/Research", "Programming Language :: Python :: 3"]
+
+[project.optional-dependencies]
+analysis = ["pandas>=2.2,<3", "scipy>=1.13,<2", "matplotlib>=3.9,<4"]
+dev = ["pytest>=8,<10", "build>=1.2,<2"]
+
+[project.scripts]
+savant-bench = "savant_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

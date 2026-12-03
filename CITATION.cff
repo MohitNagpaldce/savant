@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the SAVANT manuscript when using this code."
+title: "SAVANT: Peer-Assisted Prediction and Aggregate Reanalysis Code"
+type: software
+version: 1.1.0
+authors:
+  - family-names: Nagpal
+    given-names: Mohit
+    email: mht.nagpal@gmail.com
+license: MIT
+preferred-citation:
+  type: article
+  title: "SAVANT: A Scale-Aware Framework for Predictive Performance Evaluation of Vector Database Systems"
+  authors:
+    - family-names: Nagpal
+      given-names: Mohit
+  year: 2026
+  notes: "Manuscript under review; no published DOI asserted."
